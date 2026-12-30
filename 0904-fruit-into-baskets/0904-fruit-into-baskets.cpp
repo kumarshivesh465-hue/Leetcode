@@ -14,9 +14,7 @@ public:
                 }
                 low++;
             }
-            if(a.size() <= 2){
-                maxl = max(maxl,high-low+1);
-            }
+            maxl = max(maxl,high-low+1);
         }
         return maxl;
     }
